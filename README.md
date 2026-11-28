@@ -4,10 +4,7 @@ Software developer in Ho Chi Minh City, Viet Nam. I build full-stack products
 and desktop tools, with a focus on clear interfaces, practical automation,
 and maintainable code.
 
-## Tools I work with
+## What I do
 
-TypeScript, JavaScript, React, Next.js, Swift/SwiftUI, Electron, Hono, Convex,
-PostgreSQL, Docker, and Git.
-
-See [the portfolio](https://zachrttp.vercel.app/projects) for more projects and
-interface components.
+Code gardener. I plant ideas, prune the architecture, and let the
+agents do the watering.
